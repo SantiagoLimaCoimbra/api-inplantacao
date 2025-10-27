@@ -1,0 +1,5 @@
+# Ignorar a pasta de módulos do Node da nossa máquina local.
+node_modules
+
+# Arquivos de log do npm
+npm-debug.log
